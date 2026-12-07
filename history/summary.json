@@ -5,18 +5,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.mainedsa.org.ico",
     "slug": "maine-dsa",
     "status": "down",
-    "uptime": "99.53%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.03%",
+    "uptime": "99.52%",
+    "uptimeDay": "86.51%",
+    "uptimeWeek": "98.07%",
+    "uptimeMonth": "99.56%",
+    "uptimeYear": "98.01%",
     "time": 466,
     "timeDay": 0,
     "timeWeek": 401,
     "timeMonth": 413,
     "timeYear": 462,
     "dailyMinutesDown": {
-      "2026-07-15": 72,
       "2026-07-17": 63,
       "2026-07-18": 68,
       "2026-07-19": 192,
@@ -70,7 +69,8 @@
       "2026-10-24": 229,
       "2026-10-26": 8,
       "2026-10-25": 116,
-      "2026-10-28": 253
+      "2026-10-28": 253,
+      "2026-12-07": 194
     }
   }
 ]

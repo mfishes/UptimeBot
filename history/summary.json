@@ -4,19 +4,19 @@
     "url": "https://www.mainedsa.org",
     "icon": "https://icons.duckduckgo.com/ip3/www.mainedsa.org.ico",
     "slug": "maine-dsa",
-    "status": "down",
+    "status": "up",
     "uptime": "99.43%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "97.53%",
-    "uptimeMonth": "93.63%",
-    "uptimeYear": "97.60%",
+    "uptimeDay": "78.25%",
+    "uptimeWeek": "96.07%",
+    "uptimeMonth": "92.91%",
+    "uptimeYear": "97.58%",
     "time": 459,
-    "timeDay": 101,
-    "timeWeek": 204,
-    "timeMonth": 371,
+    "timeDay": 214,
+    "timeWeek": 218,
+    "timeMonth": 370,
     "timeYear": 462,
     "dailyMinutesDown": {
-      "2026-07-24": 273,
+      "2026-07-24": 63,
       "2026-07-25": 290,
       "2026-07-26": 253,
       "2026-07-27": 75,
@@ -71,7 +71,8 @@
       "2026-12-19": 399,
       "2026-12-20": 269,
       "2026-12-22": 281,
-      "2026-12-23": 79
+      "2026-12-23": 79,
+      "2026-12-29": 313
     }
   }
 ]
